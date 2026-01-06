@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+
+}
+
+header h1 {
+    text-align: center;
+    /* padding: 2rem;
+    background-color: rgb(243, 227, 123); */
+
+}
+
+form input {
+    padding: 0.7rem;
+    background-color: white;
+    border-radius: 0.8rem;
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+form {
+    background-color: rgb(243, 227, 123);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    padding: 1rem;
+    margin: 2rem;
+    border-radius: 0.8rem;
+    border: none;
+    box-shadow: 0 7px 10px black;
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    font-size: 1.5rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.cart-choose {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+.cart-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+.relation-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+form select {
+
+    background-color: rgb(237, 229, 11);
+    border-radius: 0.3rem;
+    width: 100%;
+    color: rgb(0, 0, 0);
+    outline: none;
+    padding: 1rem;
+    border: none;
+
+}
+
+.check {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+
+}
+
+.checkbox {
+    display: flex;
+    justify-content: center;
+}
+
+.chek1 {
+    width: 25%;
+}
+
+#btn {
+    padding: 1rem;
+    border-radius: 0.8rem;
+    border: none;
+    background-color: rgb(237, 229, 11);
+    margin-bottom: 2rem;
+}
+
+.main-block {
+    width: 100%;
+}
+header button{
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: rgb(243, 227, 123);
+    border-radius: 0.8rem;
+    border:none;
+    box-shadow: 1px 7px 10px black;
+
+    position: absolute;
+        left: 2rem;
+        top: 1rem;
+        
+}
+
+
+footer {
+    /* display: flex; */
+    display: none;
+    justify-content: center;
+    padding: 40px 0;
+}
+.gff_cart {
+    width: 360px;
+    height: 220px;
+    background: #ffc700;
+    border-radius: 18px;
+    padding: 22px;
+    color: #ffffff;
+    font-family: "Segoe UI", sans-serif;
+    position: relative;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+}
+
+
+.cip {
+  width: 55px;
+    margin-bottom: 20px;
+    position: relative;
+    top: 24px;
+    left: 19px;
+}
+
+
+.gff_logo_svg {
+      width: 128px;
+    position: absolute;
+    top: 10px;
+    right: 16px;
+
+}
+
+.number {
+        font-size: 18px;
+    letter-spacing: 3px;
+    margin-top: -10px;
+    color: black;
+    font-weight: 800;
+
+}
+
+
+.name {
+       font-size: 14px;
+    text-transform: uppercase;
+    margin-top: -31px;
+    margin-left: -96px;
+    color: black;
+    font-weight: 800;
+}
+
+.date {
+  position: absolute;
+    bottom: 16px;
+    right: 189px;
+    font-size: 14px;
+    color: black;
+    font-weight: 800;
+}
